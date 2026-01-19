@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title> Space Star</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='../css/style.css'>
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div id="timer" class="timer-box"></div>
+    <div id="gameOverBox">
+        <div>
+            <p>המשחק נגמר!</p>
+        </div>
+        <br><br>
+        <div>ניקוד כולל:
+        <span id="scoreDisplay"></span></div>
+        <div>
+            <div>
+                שיא קודם: <span id="bestScoreDisplay">0</span>
+            </div>
+            <button onclick="restart()">🎮 שחק שוב 🎮</button><br>
+            <button onclick="resetBest()">אפס שיא</button><br>
+
+        <button onclick="goHome()">דף הבית</button>
+
+        </div>
+        
+    </div>
+<button id="btnAdd">🪐התחל משחק 🪐</button>
+<br>
+<!-- <div id="end"><button onclick="end()">סיים משחק</button> -->
+</div>
+    <script src='../js/hard.js'></script>
+    <!-- רקע מטושטש -->
+    <div class="backdrop" id="backdrop"></div>
+    <!--סיום משחק--->
+    <div id="gameOverBox">
+        <button class="close-btn" onclick="closeGameOver()" title="סגור">&times;</button>
+        
+        <div class="game-over-title">המשחק נגמר</div>
+        
+        <div class="score-section">
+            <div class="score-item">
+                <div class="score-label">שורות</div>
+                <span class="score-value" id="linesDisplay">0</span>
+            </div>
+            <div class="score-item">
+                <div class="score-label">שלב</div>
+                <span class="score-value" id="levelDisplay">1</span>
+            </div>
+        </div>
+        
+        <div class="total-score">
+            
+            <div class="total-score-label">ניקוד כולל</div>
+            <div class="total-score-value" id="scoreDisplay">0</div>
+        </div>
+ 
+        
+        <div class="icon-buttons">
+            <button class="icon-button" onclick="goHome()" title="בית">
+                🏠
+            </button>
+            <button class="icon-button" onclick="restart()" title="שחק שוב">
+                🔄
+            </button>
+        </div>
+    </div>
+
+    <!-- כפתור סיום המשחק -->
+    <div id="end">
+        <button onclick="endGame()">🏁 סיים משחק</button>
+    </div>
+
+    <!-- תוכן המשחק הראשי -->
+    <!-- <button id="btnAdd" onclick="addPlanet()">🪐 לחץ ליצירת כוכבי לכת</button> -->
+    <br>
+    <span id="spanNum">0 כוכבי לכת</span>
+</body>
+</html>

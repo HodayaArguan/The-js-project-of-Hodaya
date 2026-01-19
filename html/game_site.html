@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/game_site.css">
+    <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+    <title>עולם האתגרים</title>
+</head>
+
+<body>
+    <!-- אלמנטים מרחפים ברקע -->
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+
+    <!--תפריט עליון-->
+    <nav class="top-menu">
+        <div class="menu-container">
+            <button class="menu-btn" onclick="navigate('home')">🏠 דף הבית</button>
+            <button class="menu-btn" onclick="location.href='#targetButton'">🎮 המשחקים שלנו</button>
+            <button class="menu-btn" onclick="navigate('champions')">🏆 טבלת האלופים</button>
+            <button class="menu-btn" onclick="navigate('speed')">⚡ משחקי מהירות</button>
+            <button class="menu-btn" onclick="navigate('guess')">📝 משחקי ניחוש</button>
+            <button class="menu-btn" onclick="navigate('trivia')">🧠 משחקי טריוויה</button>
+        </div>
+    </nav>
+
+    <!-- תוכן ראשי -->
+    <main class="main-content">
+        <section class="welcome-section">
+            <h1 class="main-title">שלום <span class="player-name" id="localName">!</span></h1>
+            <h2 class="subtitle">...ברוך הבא ל</h2>
+            <h2 class="brand-title">🌟 עולם האתגרים 🌟</h2>
+        </section>
+
+        <section class="description">
+            <p>
+                מחכה לכם כאן חוויה מהנה עם שלל משחקים<br>
+                !משחקים חינוכיים, מאתגרים, מפתחים ו... ממכרים<br>
+                כל יום – אתגר חדש, תוצאה חדשה, שיאים חדשים<br>
+                הצטרפו אלינו לחוויה מאתגרת וחדשנית<br>
+                !לקבוע שיאים משלכם, ואולי אף תכנסו לטבלת האלופים שלנו<br>
+            </p>
+        </section>
+
+        <section class="cta-section">
+            <button class="start-btn" onclick="startPlaying()"id="targetButton" >🚀בואו נתחיל לשחק</button>
+        </section>
+
+        <section class="features-grid">
+            <div class="feature-card" onclick="navigate('speed')">
+                <span class="feature-icon">⚡</span>
+                <h3 class="feature-title">משחקי מהירות</h3>
+                <p class="feature-desc">אתגרים מהירים שיבדקו את מהירות החשיבה שלכם</p>
+            </div>
+            
+            <div class="feature-card" onclick="navigate('guess')">
+                <span class="feature-icon">📚</span>
+                <h3 class="feature-title">משחקי ניחוש</h3>
+                <p class="feature-desc">שפרו את כישורי העברית שלכם במשחקים מהנים</p>
+            </div>
+            
+            <div class="feature-card" onclick="navigate('trivia')">
+                <span class="feature-icon">🧠</span>
+                <h3 class="feature-title">טריוויה</h3>
+                <p class="feature-desc">בדקו את הידע הכללי שלכם בנושאים מגוונים</p>
+            </div>
+            
+            <div class="feature-card" onclick="navigate('champions')">
+                <span class="feature-icon">🏆</span>
+                <h3 class="feature-title">טבלת האלופים</h3>
+                <p class="feature-desc">ראו איפה אתם בדירוג ותתחרו עם שחקנים אחרים</p>
+            </div>
+        </section>
+
+        <footer class="enjoy-footer">
+            <h1>🎉 Enjoy! 🎉</h1>
+        </footer>
+        <a href="/html/home.html"></a>
+<script src="../js/game_site.js"></script>
+
+</body>
+
+</html>

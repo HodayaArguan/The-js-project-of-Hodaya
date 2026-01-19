@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="../css/trivia.css">
+    <title>חידוניסט</title>
+</head>
+
+<body>
+    <!-- <div>
+        חידונים לפי נושאים
+    </div>
+    <div id="menu">
+        <h1>מה אתם יודעים על?</h1>
+        <button onclick="startQuiz('WhoIsSaidAbout')">על מי נאמר </button> <br>
+        <button onclick="startQuiz('money')">כסף</button> <br>
+        <button onclick="startQuiz('israel')">ישראל</button> <br>
+        <button onclick="startQuiz('worldWar')">מלחמות עולם</button> <br>
+        <button onclick="startQuiz('chapters')">פרקים בתנ"ך</button> <br>
+    </div>
+
+    <div id="quiz" style="display: none;">
+        <h2 id="question"></h2>
+        <div id="answers"></div>
+    </div>
+
+    <div id="end" style="display: none;">
+        <h2>החידון הסתיים!</h2>
+        <p id="score"></p>
+        <button onclick="restart()">חזור</button>
+    </div> -->
+    <div class="container">
+        <div id="menu">
+            <h1>🧠 ?חידוניסט - מה אתם יודעים על</h1>
+            <div class="menu-buttons">
+                <button class="menu-btn" onclick="startQuiz('WhoIsSaidAbout')">📜 על מי נאמר</button>
+                <button class="menu-btn" onclick="startQuiz('money')">💰 כסף</button>
+                <button class="menu-btn" onclick="startQuiz('israel')">🇮🇱 ישראל</button>
+                <button class="menu-btn" onclick="startQuiz('worldWar')">⚔️ מלחמות עולם</button>
+                <button class="menu-btn" onclick="startQuiz('chapters')">📖 פרקים בתנ"ך</button>
+            </div>
+        </div>
+
+        <div id="quiz" class="hidden">
+            <div class="question-counter">
+                <span id="current-question">1</span> / <span id="total-questions">10</span>
+            </div>
+            
+            <div class="timer-container">
+                <div class="circular-timer">
+                    <div class="timer-circle" id="timer-circle">
+                        <div class="timer-inner">
+                            <div class="timer-number" id="timer-number">10</div>
+                        </div>
+                        <div class="timer-progress" id="timer-progress"></div>
+                    </div>
+                </div>
+                <div class="timer-text">⏰ זמן נותר</div>
+            </div>
+            
+            <div id="question"></div>
+            <div class="answers-grid" id="answers"></div>
+        </div>
+
+        <div id="end" class="hidden">
+            <h2>🎉 החידון הסתיים!</h2>
+            <div class="score-display" id="score"></div>
+            <button class="restart-btn" onclick="restart()">🔄 חזור לתפריט</button>
+        </div>
+    </div>
+    <script src="../js/trivia.js"></script>
+
+</body>
+
+</html>

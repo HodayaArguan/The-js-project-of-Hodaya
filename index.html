@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' type='text/css' media='screen' href='./css/index.css'>
+    <title>עולם האתגרים - התחברות והרשמה</title>
+   
+</head>
+<body>
+    <!-- מיכל קונפטי -->
+    <div class="confetti-container" id="confettiContainer"></div>
+    <!-- רקע מונפש -->
+    <div class="animated-bg">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+    <!-- כותרת ראשית -->
+    <div class="main-header">
+        <h1>ברוכים הבאים</h1>
+        <div class="subtitle">לעולם האתגרים</div>
+    </div>
+    <div class="container">
+        <!-- בחירת סוג משתמש -->
+        <div class="user-type-selector" id="typeUser">
+            <button class="type-button pulse" onclick="showForm('login')">
+                🔑 משתמש קיים
+            </button>
+            <button class="type-button" onclick="showForm('signup')">
+                ⭐ משתמש חדש
+            </button>
+        </div>
+        <!-- טופס התחברות -->
+        <div id="login" class="form-container hidden">
+            <button class="back-button" onclick="showTypeSelector()">← חזרה</button>
+            <h2>🔐 התחברות</h2>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="existUsername">שם משתמש</label>
+                    <input type="text" id="existUsername" name="username" required minlength="2" maxlength="15"
+                        placeholder="הכנס את שם המשתמש שלך">
+                </div>
+                <div class="input-group">
+                    <label for="existPassword">סיסמה</label>
+                    <input type="password" id="existPassword" name="password" required minlength="8" maxlength="10"
+                        placeholder="הכנס את הסיסמה שלך">
+                </div>
+                <button type="submit" class="submit-button">🚀 התחבר לעולם האתגרים</button>
+            </form>
+        </div>
+        <!-- טופס הרשמה -->
+        <div id="signup" class="form-container hidden">
+            <button class="back-button" onclick="showTypeSelector()">← חזרה</button>
+            <h2>📝 הרשמה</h2>
+            <form id="signupForm">
+                <div class="input-group">
+                    <label for="newUsername">שם משתמש</label>
+                    <input type="text" id="newUsername" name="username" required minlength="2" maxlength="15"
+                        placeholder="בחר שם משתמש ייחודי">
+                </div>
+                <div class="input-group">
+                    <label for="newPassword">סיסמה</label>
+                    <input type="password" id="newPassword" name="password" required minlength="8" maxlength="10"
+                        placeholder="צור סיסמה חזקה">
+                </div>
+                <button type="submit" class="submit-button">🎯 הצטרף לעולם האתגרים</button>
+            </form>
+        </div>
+    </div>
+      <script src="./js/index.js"></script>
+</body>
+</html>

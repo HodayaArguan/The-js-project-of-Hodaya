@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' type='text/css' media='screen' href='../css/to_guess.css'>
+    <title>משחק ניחוש מילים</title>
+    
+</head>
+<body>
+    <div class="mountains">
+        <div class="mountain"></div>
+        <div class="mountain"></div>
+        <div class="mountain"></div>
+    </div>
+
+    <div id="timer">זמן נותר: 80 שניות</div>
+    
+    <div class="game-info">
+        <div id="attempts_display">ניחושים שנותרו: 0</div>
+        <div id="display_score">נקודות: 0</div>
+    </div>
+
+    <div id="box_container"></div>
+
+    <div class="hint-container">
+        <button class="for_hint">💡 לקבלת רמז</button>
+        <div class="to_getting_hint"></div>
+    </div>
+
+    <div class="controls">
+        <button class="newGame">🎮 התחל משחק</button>
+    </div>
+
+    <div class="keyboard-container">
+        <div id="keyboard" class="keyboard"></div>
+    </div>
+
+    <!-- מודל הודעות -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-emoji" id="modal-emoji">😊</div>
+            <div class="modal-text" id="modal-text">הודעה</div>
+            <button class="modal-close" onclick="closeModal()">המשך</button>
+        </div>
+    </div>
+    <script src="../js/to_guess.js">
+    </script>
+</body>
+</html>
